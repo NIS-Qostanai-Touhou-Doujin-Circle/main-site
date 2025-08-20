@@ -1,0 +1,47 @@
+{
+  "header": {
+    "title": "Depa Team",
+    "about": "О нас",
+    "team": "Команда",
+    "contact": "Контакт"
+  },
+  "about": {
+    "title": "О нас",
+    "description": "Depa Team - команда школьников, работающая над инновационными проектами, участвующих в различных конкурсах и хакатонах. Наш секрет - это страсть к технологиям и желание учиться."
+  },
+  "team": {
+    "title": "Познакомьтесь с командой"
+  },
+  "members": {
+    "Konstantin": {
+      "full_name": "Константин Кошевой",
+      "role": "CEO",
+      "bio": "Бэкенд-разработчик и руководитель команды"
+    },
+    "Alexander": {
+      "full_name": "Александр Ершов",
+      "role": "CTO",
+      "bio": "Фронтенд-разработчик и генератор идей"
+    },
+    "Bekzat": {
+      "full_name": "Бекзат Утеулин",
+      "role": "ML Specialist",
+      "bio": "Увлеченный машинным обучением, с страстью к данным."
+    },
+    "Saltanat": {
+      "full_name": "Салтанат Тлеген",
+      "role": "Designer",
+      "bio": "Креативный ум, стоящий за дизайном наших продуктов"
+    }
+  },
+  "contact": {
+    "title": "Связаться с нами",
+    "email": "Email: team@notsofar.live",
+    "phone": "Телефон: +7 708 261 84 06",
+    "telegram": "Telegram: @depa_team",
+    "github": "GitHub: NIS-Qostanai-Touhou-Doujin-Circle"
+  },
+  "footer": {
+    "copyright": "© 2025 Depa Team"
+  }
+}
