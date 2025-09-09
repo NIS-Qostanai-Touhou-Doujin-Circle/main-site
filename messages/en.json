@@ -3,6 +3,7 @@
     "title": "Depa Team",
     "about": "About",
     "team": "Team",
+    "projects": "Projects",
     "contact": "Contact"
   },
   "about": {
@@ -11,6 +12,16 @@
   },
   "team": {
     "title": "Meet the Team"
+  },
+  "projects": {
+    "title": "Our Projects",
+    "notSoFar": {
+      "title": "Not So Far v5",
+      "description": "A powerful news aggregator for journalists and creators. It helps you to parse news content, generate fresh articles, and instantly localize them into English, Russian, and Kazakh.",
+      "status": "In development",
+      "website": "notsofar.live",
+      "github": "View on GitHub"
+    }
   },
   "members": {
     "Konstantin": {
@@ -39,7 +50,8 @@
     "email": "Email: team@notsofar.live",
     "phone": "Phone: +7 747 7255 072",
     "telegram": "Telegram: @depa_team",
-    "github": "GitHub: NIS-Qostanai-Touhou-Doujin-Circle"
+    "github": "GitHub: NIS-Qostanai-Touhou-Doujin-Circle",
+    "linkedin": "LinkedIn: Depa Team"
   },
   "footer": {
     "copyright": "© 2025 Depa Team"

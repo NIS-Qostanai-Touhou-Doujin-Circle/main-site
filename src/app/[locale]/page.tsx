@@ -12,7 +12,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { FaTelegram, FaPhoneSquareAlt, FaGithubSquare, } from "react-icons/fa";
+import { FaTelegram, FaPhoneSquareAlt, FaGithubSquare, FaLinkedin, FaGithub } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 import { Link } from "@/i18n/navigation";
 import { ThemeToggle } from "@/components/ui/theme-toggle";
@@ -38,6 +38,9 @@ export default function Home() {
             </a>
             <a href="#team" className="hover:underline">
               {t("header.team")}
+            </a>
+            <a href="#projects" className="hover:underline">
+              {t("header.projects")}
             </a>
             <a href="#contact" className="hover:underline">
               {t("header.contact")}
@@ -142,6 +145,37 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Projects Section */}
+      <section id="projects" className="py-20 container mx-auto px-4">
+        <h2 className="text-3xl font-bold mb-8 text-center">{t("projects.title")}</h2>
+        <div className="overflow-x-auto">
+          <div className="flex gap-6 pb-4 min-w-max">
+            <Card className="w-96 flex-shrink-0">
+              <CardHeader>
+                <CardTitle className="flex items-center justify-between">
+                  {t("projects.notSoFar.title")}
+                  <span className="text-sm font-normal text-muted-foreground bg-muted px-2 py-1 rounded-full">
+                    {t("projects.notSoFar.status")}
+                  </span>
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <p className="text-sm text-muted-foreground">
+                  {t("projects.notSoFar.description")}
+                </p>
+                <div className="flex flex-col gap-2">
+                  <Button variant="outline" size="sm" asChild>
+                    <a href="https://github.com/NIS-Qostanai-Touhou-Doujin-Circle/nsf5-backend" target="_blank" rel="noopener noreferrer">
+                      <FaGithub className="h-5 w-5"/> {t("projects.notSoFar.github")}
+                    </a>
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
       {/* Contact Section */}
       <section id="contact" className="py-20 container mx-auto px-4">
         <h2 className="text-3xl font-bold mb-4">{t("contact.title")}</h2>
@@ -149,6 +183,7 @@ export default function Home() {
         <p className="flex items-center gap-2"><FaPhoneSquareAlt className="h-5 w-5"/><a href="tel:+77082618406">{t("contact.phone")}</a></p>
         <p className="flex items-center gap-2"><FaTelegram className="h-5 w-5"/><a href="https://t.me/depa_team">{t("contact.telegram")}</a></p>
         <p className="flex items-center gap-2"><FaGithubSquare className="h-5 w-5"/><a href="https://github.com/NIS-Qostanai-Touhou-Doujin-Circle">{t("contact.github")}</a></p>
+  <p className="flex items-center gap-2"><FaLinkedin className="h-5 w-5"/><a href="https://www.linkedin.com/company/108548960" target="_blank" rel="noopener noreferrer">{t("contact.linkedin")}</a></p>
         {/* Add form or more contacts here */}
       </section>
 
