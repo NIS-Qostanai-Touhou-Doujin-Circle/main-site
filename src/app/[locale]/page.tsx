@@ -91,7 +91,7 @@ export default function Home() {
           <Card key={2}>
             <CardHeader className="flex flex-col items-center">
               <Avatar className="w-24 h-24">
-                <AvatarImage src="/alexander.jpg" alt={t("members.Alexander.full_name")} />
+                <AvatarImage src="/static/alexander.jpg" alt={t("members.Alexander.full_name")} />
                 <AvatarFallback>{t("members.Alexander.full_name").split(" ").map(n => n[0]).join("")}</AvatarFallback>
               </Avatar>
               <CardTitle className="mt-4">{t("members.Alexander.full_name")}</CardTitle>
@@ -104,7 +104,7 @@ export default function Home() {
           <Card key={3}>
             <CardHeader className="flex flex-col items-center">
               <Avatar className="w-24 h-24">
-                <AvatarImage src="/bekzat.jpg" alt={t("members.Bekzat.full_name")} />
+                <AvatarImage src="/static/bekzat.jpg" alt={t("members.Bekzat.full_name")} />
                 <AvatarFallback>{t("members.Bekzat.full_name").split(" ").map(n => n[0]).join("")}</AvatarFallback>
               </Avatar>
               <CardTitle className="mt-4">{t("members.Bekzat.full_name")}</CardTitle>
@@ -117,7 +117,7 @@ export default function Home() {
           <Card key={4}>
             <CardHeader className="flex flex-col items-center">
               <Avatar className="w-24 h-24">
-                <AvatarImage src="/saltanat.jpg" alt={t("members.Saltanat.full_name")} />
+                <AvatarImage src="/static/saltanat.jpg" alt={t("members.Saltanat.full_name")} />
                 <AvatarFallback>{t("members.Saltanat.full_name").split(" ").map(n => n[0]).join("")}</AvatarFallback>
               </Avatar>
               <CardTitle className="mt-4">{t("members.Saltanat.full_name")}</CardTitle>
@@ -127,21 +127,6 @@ export default function Home() {
               <p className="text-center">{t("members.Saltanat.bio")}</p>
             </CardContent>
           </Card>
-          {/* {Object.entries(t("members")).map(([key, member], index) => (
-            <Card key={index}>
-              <CardHeader className="flex flex-col items-center">
-                <Avatar className="w-24 h-24">
-                  <AvatarImage src={member.photo} alt={member.full_name} />
-                  <AvatarFallback>{member.full_name.split(" ").map(n => n[0]).join("")}</AvatarFallback>
-                </Avatar>
-                <CardTitle className="mt-4">{member.full_name}</CardTitle>
-                <CardDescription>{member.role}</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <p className="text-center">{member.bio}</p>
-              </CardContent>
-            </Card>
-          ))} */}
         </div>
       </section>
 
